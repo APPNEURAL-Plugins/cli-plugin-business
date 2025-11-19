@@ -1,0 +1,31 @@
+{
+  "name": "@appneural/plugin-business",
+  "version": "0.0.1",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc -w -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "@appneural/cli": "*"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "chalk": "^5.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "description": "plugin-business plugin for APPNEURAL CLI",
+  "keywords": ["appneural", "plugin", "plugin-business"],
+  "author": "APPNEURAL",
+  "license": "MIT",
+  "files": ["dist", "README.md"],
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.6.3"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "name": "@appneural/plugin-business",
+  "name": "@appneural/cli-plugin-business",
   "version": "0.0.2",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -23,7 +23,7 @@
   "keywords": [
     "appneural",
     "plugin",
-    "plugin-business"
+    "cli-plugin-business"
   ],
   "author": "APPNEURAL",
   "license": "MIT",

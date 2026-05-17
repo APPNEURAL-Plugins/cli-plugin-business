@@ -1,4 +1,4 @@
-# @appneural/plugin-business
+# @appneural/cli-plugin-business
 
 ## Project Overview
 
@@ -14,7 +14,7 @@ This plugin provides business process automation and management tools for the Ap
 ## Installation
 
 ```bash
-npm add @appneural/plugin-business
+npm add @appneural/cli-plugin-business
 ```
 
 ## Available Commands (using anx tools)

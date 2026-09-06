@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This plugin provides business process automation and management tools for the Appneural platform. It enables users to automate, analyze, and optimize business workflows using intelligent commands and automation.
+This plugin provides business process automation and management tools for the APPNEURAL platform. It enables users to automate, analyze, and optimize business workflows using intelligent commands and automation.
 
 ## Benefits
 
